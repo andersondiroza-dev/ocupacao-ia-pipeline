@@ -5,7 +5,7 @@ Pipeline de Ciência de Dados que prevê, a partir de sensores IoT, se uma sala 
 Projeto avaliativo do **SCTEC Aperfeiçoar, curso Integração de IA com Dados**.
 Professor: Felipe Rodrigues Souza. Aluno: Anderson Roza.
 
-**Vídeo de apresentação:** _(link a inserir)_
+**Vídeo de apresentação:** https://drive.google.com/file/d/1Az4LVZGT9WurAQuTXMSWAcfeYP1YwQ5Y/view?usp=sharing
 
 ---
 
